@@ -20,7 +20,19 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const dest = join(outDir, 'entry.png');
 
 // Date guard: the edition must be dated 27 November 2026 and must not
-// carry any stale date from an earlier day.
+// carry any stale date from an earlier day. Evening v3 (27 Nov) hardens the
+// guard further: the entry PNG itself is now verified against the gate's
+// 1024x1024 pixel cap before any bytes are copied, because a valid-but-oversized
+// canvas is rejected by the gate outright (valid=0, never judged).
+const png = readFileSync(src);
+// IHDR width/height are big-endian 32-bit at offsets 16..23.
+{
+  const w = png.readUInt32BE(16);
+  const h = png.readUInt32BE(20);
+  if (w > 1024 || h > 1024) {
+    throw new Error(`entry: PNG is ${w}x${h}, gate allows at most 1024x1024`);
+  }
+}
 const page = readFileSync(html, 'utf8');
 if (!/FRIDAY · NOVEMBER 27, 2026/.test(page) || /NOVEMBER 2[456], 2026/.test(page)) {
   throw new Error('entry: date check failed — banner must read FRIDAY · NOVEMBER 27, 2026');
