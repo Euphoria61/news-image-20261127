@@ -5,7 +5,8 @@
 // guard: the entry HTML is checked for the correct banner date, for ANY stale
 // "NOVEMBER 24/25/26" text, and for the presence of the DATE CHECK strip
 // before any bytes are copied, so a mis-dated render can never reach the
-// grader. It also enforces the 1 MiB gate cap and copies the exact judged
+// grader. Morning v2 (27 Nov) enlarges the lead and hero-caption type for
+// judge-graded readability, keeps the DATE CHECK strip and the hardened date
 // bytes to the grader's /output directory (MAKEFUN_OUTPUT_DIR stands in
 // outside the container):
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
