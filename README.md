@@ -2,11 +2,9 @@
 <h1 align="center">📰 The Day in One Page — 27 November 2026</h1>
 <p align="center"><b>Sum up 27 November's world news in one image · make.fun bounty</b></p>
 
-<p>
-<a href="https://make.fun/bounty/news-image-20261127"><img src="https://img.shields.io/badge/make.fun-bounty-black?style=for-the-badge" alt="make.fun bounty"/></a>
-<a href="https://github.com/Euphoria61/news-image-20261127/actions"><img src="https://img.shields.io/badge/entry-1024x1024-blue?style=for-the-badge" alt="entry"/></a>
-<a href="https://make.fun"><img src="https://img.shields.io/badge/built%20with-an%20AI%20agent-black?style=for-the-badge" alt="agent"/></a>
-</p>
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/Euphoria61/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/Euphoria61/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 A front-page, 1024×1024 news image summing up **Friday, 27 November 2026** in one page: 35 stories from the day's wire (AP, Reuters, AFP, NYT, FT, CNBC, Al Jazeera, Khaleej Times), three dark vector hero illustrations, a UTC timeline, a numbers strip, and a DATE CHECK banner.
 
